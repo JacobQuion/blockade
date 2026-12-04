@@ -79,6 +79,4 @@ extension/
 
 <div align="center">
 
-Built by **Jacob Quion** · UC Berkeley
-
 </div>
