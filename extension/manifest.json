@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Blockade",
+  "version": "2.2",
+  "description": "Blocks frsim.com and sends you back to studying.",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "*://frsim.com/*",
+    "*://*.frsim.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "block",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
