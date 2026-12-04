@@ -8,11 +8,6 @@
 
 ![Blockade block page: a pixel-art Berkeley sunset with the Campanile, a Golden Gate Bridge in the distance and a "Remember why" dialog](docs/screenshot.png)
 
-![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-d97757?style=flat-square&labelColor=1d1c1a)
-![JavaScript](https://img.shields.io/badge/Vanilla-JavaScript-d97757?style=flat-square&labelColor=1d1c1a)
-![Canvas](https://img.shields.io/badge/Canvas-Pixel%20Art-d97757?style=flat-square&labelColor=1d1c1a)
-![macOS](https://img.shields.io/badge/macOS-LaunchAgent-d97757?style=flat-square&labelColor=1d1c1a)
-
 </div>
 
 ---
